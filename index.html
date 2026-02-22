@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17960484522"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'AW-17960484522');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ligga Telecom - Internet de Fibra Óptica</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Ligga Telecom</div>
+            <button class="btn btn-accent" onclick="handleWhatsApp()">Fale Conosco</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Internet de Fibra Óptica <span class="text-accent">Ultra Rápida</span></h1>
+                <p>Conexão estável, velocidade incomparável e atendimento humanizado via WhatsApp. Ligga Telecom: a fibra que conecta você com o melhor custo-benefício.</p>
+                <div class="hero-btns">
+                    <button class="btn btn-accent btn-lg" onclick="handleWhatsApp()">Fale Conosco no WhatsApp</button>
+                    <button class="btn btn-outline btn-lg" onclick="scrollToPlans()">Ver Planos</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="plans">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossos Planos</h2>
+                <p>Escolha a velocidade ideal para sua casa ou empresa</p>
+            </div>
+            <div class="plans-grid">
+                <!-- Plan 500 -->
+                <div class="plan-card">
+                    <h3>500 Mega</h3>
+                    <p class="plan-desc">Perfeito para navegação e streaming</p>
+                    <div class="plan-price">R$ 99,00<span>/mês</span></div>
+                    <div class="plan-speed">500 Mbps</div>
+                    <ul class="plan-features">
+                        <li>Fibra Óptica</li>
+                        <li>Wi-Fi 6</li>
+                        <li>Instalação Grátis</li>
+                        <li>Suporte 24h</li>
+                    </ul>
+                    <button class="btn btn-primary w-full" onclick="handleWhatsApp()">Contratar Agora</button>
+                </div>
+                <!-- Plan 600 (Popular) -->
+                <div class="plan-card highlighted">
+                    <div class="badge">MAIS POPULAR</div>
+                    <h3>600 Mega</h3>
+                    <p class="plan-desc">Ideal para trabalho remoto e múltiplos dispositivos</p>
+                    <div class="plan-price">R$ 119,90<span>/mês</span></div>
+                    <div class="plan-speed">600 Mbps</div>
+                    <ul class="plan-features">
+                        <li>Fibra Óptica</li>
+                        <li>Wi-Fi 6</li>
+                        <li>Instalação Grátis</li>
+                        <li>Suporte 24h</li>
+                        <li>Prioridade</li>
+                    </ul>
+                    <button class="btn btn-accent w-full" onclick="handleWhatsApp()">Contratar Agora</button>
+                </div>
+                <!-- Plan 800 -->
+                <div class="plan-card">
+                    <h3>800 Mega</h3>
+                    <p class="plan-desc">Máxima velocidade para tudo</p>
+                    <div class="plan-price">R$ 149,90<span>/mês</span></div>
+                    <div class="plan-speed">800 Mbps</div>
+                    <ul class="plan-features">
+                        <li>Fibra Óptica</li>
+                        <li>Wi-Fi 6</li>
+                        <li>Instalação Grátis</li>
+                        <li>Suporte 24h</li>
+                        <li>Prioridade</li>
+                    </ul>
+                    <button class="btn btn-primary w-full" onclick="handleWhatsApp()">Contratar Agora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h4>Ligga Telecom</h4>
+                    <p>Internet de fibra óptica com qualidade e atendimento humanizado.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Planos</h4>
+                    <ul>
+                        <li>500 Mega</li>
+                        <li>600 Mega</li>
+                        <li>800 Mega</li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p>WhatsApp: (41) 98760-0220</p>
+                    <p>Email: contato@ligga.com.br</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ligga Telecom. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <div class="whatsapp-float" onclick="handleWhatsApp()">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
